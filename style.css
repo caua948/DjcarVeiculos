@@ -1,0 +1,94 @@
+    body{
+        font-family: arial sans-serif;
+        background-color: #f5f5f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        padding: 10px;
+    }
+    .container{
+        background-color: black;
+        color: white;
+        padding: 20px;
+        border-radius: 12px;
+        width: 100%;
+        max-width: 380px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); 
+    }
+    h2{
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .linha{
+        display: flex;
+        justify-content: space-between;
+        margin: 8px 0;
+        align-items: center;
+        flex-wrap: wrap;
+     
+    }
+    .linha span:last-child{
+        flex: 1 1 auto;
+        min-width: 140px;
+        text-align: right;
+        min-width: 100px; /* largura fixa para alinhar valores */
+    }
+    input{
+        width: 100px;
+        text-align: right;
+        border: none;
+        padding: 6px;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+    .total{
+        font-weight: bold;
+        margin-top: 12px;
+        border-top: 1px solid white;
+        padding-top: 10px;
+        font-size: 18px;
+    }
+    .botoes{
+        margin-top: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    button{
+        flex: 1;
+        background-color: #00aaff;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: 0.2s;
+    }
+    button:hover{
+        background-color: #0088cc;
+    }    
+    /* Ajuste de impressão */
+    @media print{
+    body{
+        background: white;
+        height: auto;
+        padding: 0;
+    }
+    .container{
+        box-shadow: none;
+        background: white;
+        color: black;
+    }
+    button, .botoes{
+        display: none;
+    }
+    input{
+        border: none;
+        background: none;
+        color: black;
+    }
+    
+}
